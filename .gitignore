@@ -1,0 +1,28 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# База данных (если используете SQLite)
+db.sqlite3
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Логи и загруженные файлы
+*.log
+media/
+staticfiles/
+
+# Настройки окружения
+.env
+.venv
